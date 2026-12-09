@@ -12,4 +12,4 @@ Na graduação programei em Python (MC102) e em C (MC202), onde implementei do z
 
 **Idiomas:** português (nativo), inglês (C1), alemão (C1)
 
-[LinkedIn](LINK_DO_LINKEDIN) · [SEU_EMAIL](mailto:SEU_EMAIL)
+[pedrogesswein@icloud.com](mailto:pedrogesswein@icloud.com)
