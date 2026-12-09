@@ -1,6 +1,6 @@
 ## Pedro Gesswein
 
-Estudante de Engenharia de Computação na Unicamp. Procuro estágio em desenvolvimento de software a partir de 2027.
+Estudante de Engenharia de Computação na Unicamp.
 
 Coordeno o departamento de computação da equipe de sumô da [Phoenix Unicamp](https://www.phoenixunicamp.com/), a equipe de robótica da universidade. Trabalhei no firmware em C++ dos robôs rádio-controlados e dos autônomos, e hoje estamos unificando esses códigos em uma base única para todos os robôs, com um ambiente do PlatformIO para cada um.
 
