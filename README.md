@@ -12,4 +12,4 @@ Na graduação programei em Python (MC102) e em C (MC202), onde implementei do z
 
 **Idiomas:** português (nativo), inglês (C1), alemão (C1)
 
-[LinkedIn](https://www.linkedin.com/in/pedro-carvalho-gesswein-32286a440) · [pedrogesswein@icloud.com](mailto:pedrogesswein@icloud.com)
+[LinkedIn](https://www.linkedin.com/in/pedrogesswein) · [pedrogesswein@icloud.com](mailto:pedrogesswein@icloud.com)
